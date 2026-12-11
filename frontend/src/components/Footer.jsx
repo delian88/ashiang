@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { api } from '../api/client';
+import Reveal from './Reveal';
 
 export default function Footer({ site, recentPosts = [] }) {
   const [email, setEmail] = useState('');
@@ -30,15 +31,15 @@ export default function Footer({ site, recentPosts = [] }) {
     <>
       <section className="contact-strip">
         <div className="container contact-strip-grid">
-          <div>
+          <Reveal variant="up" delay={0}>
             <h4>LOCATION</h4>
             <p>{contactInfo.location}</p>
-          </div>
-          <div>
+          </Reveal>
+          <Reveal variant="up" delay={80}>
             <h4>OUR HOURS</h4>
             <Link to="/timetable">{contactInfo.hours}</Link>
-          </div>
-          <div>
+          </Reveal>
+          <Reveal variant="up" delay={160}>
             <h4>CONTACT US</h4>
             <p>
               <Link to="/contact">
@@ -47,8 +48,8 @@ export default function Footer({ site, recentPosts = [] }) {
                 {contactInfo.emails[1]}
               </Link>
             </p>
-          </div>
-          <div>
+          </Reveal>
+          <Reveal variant="up" delay={240}>
             <h4>FOLLOW US</h4>
             <p style={{ display: 'flex', gap: '12px', flexWrap: 'wrap' }}>
               {contactInfo.socials.map((s) => (
@@ -57,13 +58,13 @@ export default function Footer({ site, recentPosts = [] }) {
                 </a>
               ))}
             </p>
-          </div>
+          </Reveal>
         </div>
       </section>
 
       <footer className="site-footer">
         <div className="container">
-          <div className="footer-grid">
+          <Reveal variant="up" className="footer-grid">
             <div>
               <h3>{site.shortName}</h3>
               <p style={{ marginTop: 0, color: '#e2e8f0', fontWeight: 600 }}>
@@ -119,7 +120,7 @@ export default function Footer({ site, recentPosts = [] }) {
                 </div>
               )}
             </div>
-          </div>
+          </Reveal>
 
           <div className="footer-bottom">
             <span>© {new Date().getFullYear()} {site.agencyName} ({site.shortName}). All rights reserved.</span>

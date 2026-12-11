@@ -24,6 +24,7 @@ function ScrollToTop() {
 export default function App() {
   const [site, setSite] = useState(null);
   const [recentPosts, setRecentPosts] = useState([]);
+  const location = useLocation();
 
   useEffect(() => {
     api.getSite().then(setSite).catch(console.error);
@@ -37,7 +38,7 @@ export default function App() {
     <div className="app-shell">
       <ScrollToTop />
       <Header site={site} />
-      <main>
+      <main key={location.pathname} className="page-transition">
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/aboutus" element={<AboutPage />} />

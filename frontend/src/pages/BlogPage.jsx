@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { api } from '../api/client';
 import PageBanner from '../components/PageBanner';
+import Reveal from '../components/Reveal';
 
 export default function BlogPage() {
   const [posts, setPosts] = useState([]);
@@ -37,8 +38,14 @@ export default function BlogPage() {
             <p>Loading articles...</p>
           ) : (
             <div className="news-grid">
-              {posts.map((post) => (
-                <article key={post.slug} className="news-card">
+              {posts.map((post, idx) => (
+                <Reveal
+                  key={post.slug}
+                  variant="up"
+                  delay={(idx % 3) * 80}
+                  as="article"
+                  className="news-card"
+                >
                   <div>
                     <div className="news-meta">
                       {post.category} • {post.date}
@@ -53,7 +60,7 @@ export default function BlogPage() {
                   <Link to={`/blog/${post.slug}`} style={{ fontWeight: 700, fontSize: '13px' }}>
                     Read Article →
                   </Link>
-                </article>
+                </Reveal>
               ))}
             </div>
           )}

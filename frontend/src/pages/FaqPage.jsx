@@ -63,7 +63,7 @@ export default function FaqPage() {
                   </span>
                   {isOpen ? <ChevronUp size={18} /> : <ChevronDown size={18} />}
                 </button>
-                {isOpen && <div className="faq-answer">{item.answer}</div>}
+                {isOpen && <div className="faq-answer faq-answer-animate">{item.answer}</div>}
               </div>
             );
           })}

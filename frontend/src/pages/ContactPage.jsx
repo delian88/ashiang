@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { api } from '../api/client';
 import PageBanner from '../components/PageBanner';
+import Reveal from '../components/Reveal';
 
 export default function ContactPage({ mode = 'contact' }) {
   const [data, setData] = useState(null);
@@ -67,7 +68,7 @@ export default function ContactPage({ mode = 'contact' }) {
 
       <section className="section">
         <div className="container contact-grid">
-          <div>
+          <Reveal variant="left">
             <div className="section-kicker">Reach ASHIA</div>
             <h2 className="section-title">{data.title}</h2>
             <p>{data.subtitle}</p>
@@ -97,9 +98,9 @@ export default function ContactPage({ mode = 'contact' }) {
                 </p>
               ))}
             </div>
-          </div>
+          </Reveal>
 
-          <div className="info-panel" style={{ borderLeft: 'none', borderTop: '4px solid var(--ashia-green)' }}>
+          <Reveal variant="right" delay={120} className="info-panel" style={{ borderLeft: 'none', borderTop: '4px solid var(--ashia-green)' }}>
             <h3 style={{ marginBottom: '18px' }}>
               {mode === 'appointment' ? 'Make an Appointment' : 'Send Us a Message'}
             </h3>
@@ -170,12 +171,12 @@ export default function ContactPage({ mode = 'contact' }) {
                 {submitting ? 'Sending...' : 'Submit Request'}
               </button>
             </form>
-          </div>
+          </Reveal>
         </div>
       </section>
 
       <section className="section section-muted">
-        <div className="container">
+        <Reveal variant="up" className="container">
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '16px', marginBottom: '22px' }}>
             <h2 className="section-title" style={{ marginBottom: 0 }}>
               {data.registrationPointsTitle}
@@ -212,7 +213,7 @@ export default function ContactPage({ mode = 'contact' }) {
               </tbody>
             </table>
           </div>
-        </div>
+        </Reveal>
       </section>
     </div>
   );

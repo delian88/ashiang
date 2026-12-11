@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { CheckCircle2 } from 'lucide-react';
 import { api } from '../api/client';
 import PageBanner from '../components/PageBanner';
+import Reveal from '../components/Reveal';
 
 export default function BenefitsPage() {
   const [data, setData] = useState(null);
@@ -25,12 +26,20 @@ export default function BenefitsPage() {
 
       <section className="section">
         <div className="container">
-          <div className="section-kicker">{data.kicker}</div>
-          <h2 className="section-title">{data.title}</h2>
+          <Reveal variant="up">
+            <div className="section-kicker">{data.kicker}</div>
+            <h2 className="section-title">{data.title}</h2>
+          </Reveal>
 
           <div style={{ display: 'grid', gap: '20px', marginTop: '28px' }}>
-            {data.items.map((item) => (
-              <div key={item.title} className="info-panel" style={{ display: 'flex', gap: '16px', alignItems: 'flex-start' }}>
+            {data.items.map((item, idx) => (
+              <Reveal
+                key={item.title}
+                variant="left"
+                delay={idx * 70}
+                className="info-panel"
+                style={{ display: 'flex', gap: '16px', alignItems: 'flex-start' }}
+              >
                 <CheckCircle2
                   size={24}
                   style={{ color: 'var(--ashia-green)', flexShrink: 0, marginTop: '2px' }}
@@ -41,15 +50,15 @@ export default function BenefitsPage() {
                   </h4>
                   <p>{item.description}</p>
                 </div>
-              </div>
+              </Reveal>
             ))}
           </div>
 
-          <div style={{ marginTop: '36px' }}>
+          <Reveal variant="up" delay={120} style={{ marginTop: '36px' }}>
             <Link to="/contact" className="btn btn-primary">
               Enroll With ASHIA Today
             </Link>
-          </div>
+          </Reveal>
         </div>
       </section>
     </div>
