@@ -1,0 +1,628 @@
+{
+  "home": {
+    "slides": [
+      {
+        "id": 1,
+        "kicker": "WELCOME TO",
+        "title": "ANAMBRA STATE HEALTH INSURANCE AGENCY",
+        "ctaLabel": "REGISTER NOW",
+        "ctaPath": "/services",
+        "image": "/assets/images/ashia-slide-1.jpeg"
+      },
+      {
+        "id": 2,
+        "kicker": "AT ASHIA",
+        "title": "We have an army of health professionals at your disposal",
+        "ctaLabel": "FIND OUT MORE",
+        "ctaPath": "/services",
+        "image": "/assets/images/ashia-slide-2.jpeg"
+      },
+      {
+        "id": 3,
+        "kicker": "TRUE HAPPINESS",
+        "title": "Give your family and loved ones the true happiness they deserve",
+        "ctaLabel": "REGISTER THEM WITH ASHIA",
+        "ctaPath": "/contact",
+        "image": "/assets/images/ashia-slide-1.jpeg"
+      }
+    ],
+    "quickBoxes": [
+      {
+        "title": "APPOINTMENTS",
+        "description": "MON-FRI: 09:00-18:00 SAT-SUN: 10:00 - 14:00",
+        "path": "/timetable",
+        "icon": "/assets/images/appointment.png"
+      },
+      {
+        "title": "SERVICES",
+        "description": "Check our list of services and prices.",
+        "path": "/services",
+        "icon": "/assets/images/services.png"
+      },
+      {
+        "title": "TEST RESULTS",
+        "description": "You can check your test results online.",
+        "path": "/benefits",
+        "icon": "/assets/images/test-results.png"
+      }
+    ],
+    "featureCards": [
+      {
+        "title": "PROFESSIONALS",
+        "description": "Have access to the best health professionals, get ultimate care and royal treatment",
+        "icon": "/assets/images/physician.png",
+        "path": "/services"
+      },
+      {
+        "title": "BEST HOSPITALS",
+        "description": "Get unrestricted access to the best medical infrastructure and facilities in our providers' hospitals",
+        "icon": "/assets/images/vaccination.png",
+        "path": "/services"
+      },
+      {
+        "title": "AFFORDABLEHEALTHCARE",
+        "description": "Your healthcare should not break your bank, get a plan from ASHIA and enjoy quality service",
+        "icon": "/assets/images/surgery.png",
+        "path": "/services"
+      },
+      {
+        "title": "24/7 HEALTHCARE",
+        "description": "Our providers' offer 24/7 services, so you are covered and guaranteed prompt quality service anytime",
+        "icon": "/assets/images/physician.png",
+        "path": "/services"
+      }
+    ],
+    "whoWeAre": {
+      "kicker": "WHO WE ARE",
+      "title": "Anambra State Health Insurance Agency",
+      "intro": "In line with the vision of Chief. Willie Obiano's administration of quality and affordable health for every resident of Anambra, the Anambra State Health Insurance Agency was established by the Anambra State Health Insurance Scheme Law 2016.",
+      "vision": "To increase social health insurance as a proportion of total health expenditure from less than 1% in 2017 in Anambra State to at least 90% by 2030.",
+      "mission": "Strategic purchasing of quality health care services for all residents of Anambra State in a pre-payment model from equitably distributed network of standard facilities managed in a digitalized system in a manner that positions the State to achieve the SDGs Universal Health Coverage target.",
+      "objective": "Our principal objective is to promote, regulate, supervise, implement and ensure the effective administration of Anambra State Health Insurance Scheme.",
+      "aimTitle": "Our Aim",
+      "aimText": "The aim of the Agency is to provide mandatory Health Insurance which shall entitle the insured persons to the benefits of prescribed good quality and cost-effective health services as set out in the service delivery package."
+    },
+    "providerAndPlan": [
+      {
+        "title": "LOCATE A PROVIDER",
+        "description": "We have a network of over 500 hospitals in Anambra state only. This guarantees you prompt and quality healthcare anywhere, anytime",
+        "icon": "/assets/images/appointment.png",
+        "path": "/contact"
+      },
+      {
+        "title": "PICK A HEALTH PLAN",
+        "description": "We have a plan for you, regardless of your occupation and income level, pick a plan for yourself and loved ones today and start living a happy and healthy life",
+        "icon": "/assets/images/test-results.png",
+        "path": "/benefits"
+      }
+    ],
+    "healthPlanServices": {
+      "title": "SERVICES UNDER OUR HEALTH PLANS INCLUDE",
+      "column1": [
+        "ROUTINE MEDICAL CARE",
+        "PHISIOTHERAPHY",
+        "MINOR SURGERY",
+        "NURSING SERVICES",
+        "FLU VACCINATION",
+        "DIAGNOSTIC IMAGING",
+        "UROLOGY"
+      ],
+      "column2": [
+        "ALERGY / IMMUNOLOGY",
+        "ANESTHESIOLOGY",
+        "INTERNAL & FAMILY MEDICINE",
+        "ENDOCRINOLOGY",
+        "WEIGHT LOSS & WELLNESS",
+        "GASTROENTEROLOGY",
+        "PEDIATRICS"
+      ],
+      "footnote": "Based on the plan you choose, most of our partners and providers render the listed services. We ensure prompt delivery of these services.",
+      "ctaLabel": "CLICK TO FIND OUR REGISTRATION POINT NEAR YOU AN ENROLL TODAY!",
+      "ctaPath": "/contact"
+    },
+    "agencyTabs": {
+      "heading": "ANAMBRA STATE HEALTH INSURANCE AGENCY",
+      "tabs": [
+        {
+          "id": "leadership",
+          "label": "ASHIA LEADERSHIP",
+          "title": "ASHIA Leadership",
+          "body": "The Management team of Anambra State Health Insurance Agency is led by Dr. Augustine Ezeka"
+        },
+        {
+          "id": "why-ashia",
+          "label": "Why ASHIA ?",
+          "title": "Why ASHIA ?",
+          "body": "Please provide more information."
+        },
+        {
+          "id": "partners",
+          "label": "Our Partners",
+          "title": "Our Partners",
+          "body": "Please provide more information."
+        },
+        {
+          "id": "trusted-care",
+          "label": "5 Years of trusted Care",
+          "title": "5 Years of trusted Care",
+          "body": "Please provide more information."
+        }
+      ]
+    },
+    "serviceHighlights": [
+      {
+        "title": "Medical Treatment",
+        "icon": "/assets/images/icon02.png"
+      },
+      {
+        "title": "Emergency Help",
+        "icon": "/assets/images/icon03.png"
+      },
+      {
+        "title": "Medical professionals",
+        "icon": "/assets/images/icon01.png"
+      },
+      {
+        "title": "Qualified Doctors",
+        "icon": "/assets/images/icon04.png"
+      }
+    ],
+    "videoSection": {
+      "title": "IMPORTANCE OF HEALTH INSURANCE AND ROLE OF ASHIA TO ANAMBRA CITIZENS",
+      "subtitle": "Anambra state citizens",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Dyp2sSA1APA",
+      "youtubeEmbedUrl": "https://www.youtube.com/embed/Dyp2sSA1APA",
+      "ctaLabel": "FIND MORE",
+      "ctaPath": "/services"
+    },
+    "inTheNews": {
+      "heading": "ASHIA in the news",
+      "items": [
+        {
+          "title": "Amawbia Community Enrolls 100 Beneficiaries Into Anambra State Health Insurance Scheme",
+          "slug": "amawbia-community-enrolls-100-beneficiaries-into-anambra-state-health-insurance-scheme"
+        },
+        {
+          "title": "Be Your Brother’s Keeper: Anambra’s Adoption Model for Health Insurance",
+          "slug": "be-your-brothers-keeper-anambras-adoption-model-for-health-insurance"
+        },
+        {
+          "title": "Hormone changes during menstrual cycle alter problem-solving strategies",
+          "slug": "hormone-changes-during-menstrual-cycle-alter-problem-solving-strategies"
+        }
+      ],
+      "ctaLabel": "FIND MORE",
+      "ctaPath": "/services"
+    }
+  },
+  "about": {
+    "title": "ABOUT US",
+    "intro": "In line with the vision of Chief. Willie Obiano's administration of quality and affordable health for every resident of Anambra, the Anambra State Health Insurance Agency was established by the Anambra State Health Insurance Scheme Law 2016. The aim of the Agency is to provide mandatory Health Insurance which shall entitle the insured persons to the benefits of prescribed good quality and cost-effective health services as set out in the service delivery package. We are mandated by law to provide quality healthcare that is efficient, equitable, affordable and accessible to all residents of Anambra State. Promotive, preventive, curative and rehabilitative care are included in our range of services, which could be medical or surgical as determined by enrollees need.",
+    "vision": "To increase social health insurance as a proportion of total health expenditure from less than 1% in 2017 in Anambra State to at least 90% by 2030.",
+    "mission": "Strategic purchasing of quality health care services for all residents of Anambra State in a pre-payment model from equitably distributed network of standard facilities managed in a digitalized system in a manner that positions the State to achieve the SDGs Universal Health Coverage target.",
+    "generalObjective": "Our principal objective is to promote, regulate, supervise, implement and ensure the effective administration of Anambra State Health Insurance Scheme.",
+    "appointmentBanner": {
+      "title": "Make an Appointment",
+      "subtitle": "Book an appoitment to visit any of our providers today"
+    },
+    "leadership": [
+      {
+        "name": "Prof. Ilochi Okafor",
+        "bio": "Professor Ilochi Okafor SAN is a Ford Foundation Fellow of University of Pennsylvania, a former Attorney-General of Anambra State, a Law Professor and a former Vice-Chancellor of Nnamdi Azikwe University, Awka. He is an exemplary administrator"
+      }
+    ],
+    "managementTeam": [
+      {
+        "name": "Dr. Simeon Onyemaechi",
+        "role": "Managing Director/CEO",
+        "bio": "He is the Managing Director/CEO of ASHIA with a demonstrated history of working in the hospital & health care industry. Skilled in Health Insurance, Program Evaluation, Operations Research, System Monitoring, and Organizational Leadership. Strong business development professional graduated from Madonna University, Nigeria."
+      },
+      {
+        "name": "Dr. Adaobi Nkemka",
+        "role": "Head of Department Health Services, Standards and Quality Control (HSSQC)",
+        "bio": "Head of Department Health Services, Standards and Quality Control (HSSQC)"
+      },
+      {
+        "name": "Mr. Tochukwu Ibeziako",
+        "role": "Head, Planning, Research and Statistics Department (PRS)",
+        "bio": "Head, Planning, Research and Statistics Department (PRS)"
+      },
+      {
+        "name": "Mr. Clinton Okuakaji",
+        "role": "Head, Information and Communications Technology (ICT) Department",
+        "bio": "Head, Information and Communications Technology (ICT) Department"
+      },
+      {
+        "name": "Mr. Chinonso Anekwe",
+        "role": "Head, Accounts Department",
+        "bio": "Head, Accounts Department"
+      },
+      {
+        "name": "Mrs. Chinelo Chukwuneke",
+        "role": "Head, Marketing Department",
+        "bio": "Head, Marketing Department"
+      },
+      {
+        "name": "Mrs. Blessing Ikedinma",
+        "role": "Head, Human Resource/Admin",
+        "bio": "Head, Human Resource/Admin"
+      }
+    ]
+  },
+  "services": {
+    "title": "Services Provided by Partners",
+    "intro": "Providers registered with Anambra State Health Insurance Agency provides services that spans across different medical fields. When you enroll with us, your insurance covers health issues to acertain extent in most of this fields.",
+    "items": [
+      {
+        "name": "Pulmonary",
+        "description": "Sicknesses or ailments relating to the lungs"
+      },
+      {
+        "name": "Cardiology",
+        "description": "Heart related problems are taken care of by some providers on our network"
+      },
+      {
+        "name": "Cosmetic Solutions",
+        "description": "Register with AISHA, our partners provide cosmetic solutions"
+      },
+      {
+        "name": "Eye",
+        "description": "Ophthalmology and eye care services through our accredited providers."
+      },
+      {
+        "name": "Dental care",
+        "description": "Preventive and restorative dental services through accredited dental centres."
+      },
+      {
+        "name": "Ear treatment",
+        "description": "Ear, nose and throat (ENT) diagnostic and treatment services."
+      },
+      {
+        "name": "Urology",
+        "description": "Urological consultations and procedures covered under our health plans."
+      },
+      {
+        "name": "X-ray",
+        "description": "Diagnostic imaging and radiological investigations."
+      },
+      {
+        "name": "Neurology",
+        "description": "Specialist neurological evaluations and management via referral."
+      },
+      {
+        "name": "Fertility",
+        "description": "Reproductive health consultations and fertility support services."
+      },
+      {
+        "name": "Gastroenterology",
+        "description": "Diagnosis and treatment of digestive system conditions."
+      }
+    ]
+  },
+  "benefits": {
+    "kicker": "We got it all",
+    "title": "Benefits of joining ASHIA",
+    "items": [
+      {
+        "title": "Financial coverage",
+        "description": "You are financially covered against treatment costs for a wide range of diseases within a specific limit."
+      },
+      {
+        "title": "Cashless claim process",
+        "description": "If you get admitted to a network hospital, ASHIA will settle the bill directly with the hospital without you having to pay anything."
+      },
+      {
+        "title": "Coverage for medical expenses",
+        "description": "You cannot predict when a chronic medical problem may occur to you or your loved ones. If you have a family floater or individual health policies, ASHIA would take care of the medical bills while you can concentrate on the treatment process instead."
+      },
+      {
+        "title": "Option of cashless or reimbursement expenses",
+        "description": "With cashless treatment facilities, you do not have to pay anything from your pocket if you opt for sufficient cover. Take the patient to any of the network hospitals with which ASHIA has a tie-up, and inform us at the earliest. we will settle the bill with the hospital directly. Alternately, in case of accident or emergency you can get treated at any hospital or by any healthcare provider of your choice and file for a reimbursement claim by submitting original invoices and required documents to the insurer."
+      },
+      {
+        "title": "Benefits apart from hospitalisation costs",
+        "description": "ASHIA also provide ambulance services up to a certain amount, coverage for online or e-consultations, expenses for harvesting a major organ from a donor, lifetime renewability options, free preventive health check-ups and more."
+      },
+      {
+        "title": "Maternity benefits and alternative treatments",
+        "description": "ASHIA covers maternity expenses in our policy plans. This is particularly beneficial for young couples who are planning or expecting a child."
+      },
+      {
+        "title": "Cashless Claim Service",
+        "description": "With cashless claim services, you can get treated at some of the best hospitals across Anambra without paying anything out of your pocket. You just have to get admitted at any one of the network hospitals with which your ASHIA has a tie-up. Once you inform. To get a cashless claim, your treatment cost should be within the coverage amount."
+      }
+    ]
+  },
+  "faq": {
+    "title": "FREQUENTLY ASKED QUESTIONS",
+    "subtitle": "GOT QUESTIONS? WE HAVE ANSWERS",
+    "items": [
+      {
+        "id": 1,
+        "question": "Can my siblings, children or parents be registered on my form?",
+        "answer": "Parents, siblings and other relatives are not to be registered on your form. The scheme covers only the principal staff, spouse and four (4) biological children for the formal sector. However, you can purchase regular individual plans for your siblings and parents from ASHIA directly. For the informal sector, premium payment covers each individual and not a spouse, child nor parent."
+      },
+      {
+        "id": 2,
+        "question": "Can I register more than one wife or above four (4) children?",
+        "answer": "You are entitled to register just one wife and maximum of 4 biological children for the formal sector. However, you have the option of purchasing our regular plan and paying an additional premium for each additional spouse or dependant as many as you want."
+      },
+      {
+        "id": 3,
+        "question": "My child is above 18 years, can I register him/her?",
+        "answer": "The age limit for the dependants on the scheme shall be 18 years or a maximum of 21 years, if still in a tertiary institution for the formal sector enrolees."
+      },
+      {
+        "id": 4,
+        "question": "Can I register my family in separate hospitals different from mine?",
+        "answer": "Yes, each family member can choose a different hospital from the principal insured, especially if the members are residing in different locations."
+      },
+      {
+        "id": 5,
+        "question": "Can I choose more than one (1) hospital?",
+        "answer": "No. Each enrollee is entitled to choose only one preferred provider. However, you would be referred to a secondary facility if there be need for it."
+      },
+      {
+        "id": 6,
+        "question": "Can I get my membership ID card replaced if it is lost or stolen?",
+        "answer": "Yes. You should immediately notify ASHIA for loss or theft of the ID card. Replacement of the ID card would attract a token fee from the enrollee."
+      },
+      {
+        "id": 7,
+        "question": "Can I attend a hospital without my membership ID card?",
+        "answer": "NO"
+      },
+      {
+        "id": 8,
+        "question": "What is the limit of my healthcare benefit?",
+        "answer": "There is no financial limit within the year for covered services."
+      },
+      {
+        "id": 9,
+        "question": "If the medical bill incurred is high, does the health plan or my employers surcharge me?",
+        "answer": "No, you will not be required to pay any additional amount nor any deductions made for high medical bills regardless of the number of visits made to the provider except for the 10% statutory co-payment on drugs prescribed."
+      },
+      {
+        "id": 10,
+        "question": "How do I register for the scheme?",
+        "answer": "To register unto the scheme, each enrolee must complete the enrolee family data form (online or hardcopy) and attach a recent passport photograph for each person to be enrolled."
+      },
+      {
+        "id": 11,
+        "question": "Can I register for hospitals not listed in your network?",
+        "answer": "If your health provider of choice is not on the scheme, you may introduce them for possible inclusion in the provider list. This is subject to ASHIA discretion."
+      },
+      {
+        "id": 12,
+        "question": "Who chooses the provider? The ASHIA or Enrolee?",
+        "answer": "The enrolee has the sole right to choose any preferred provider within our network."
+      },
+      {
+        "id": 13,
+        "question": "Do I start accessing healthcare immediately after registration/change of healthcare provider?",
+        "answer": "No, there is a waiting period of 30 days after registration/change of healthcare provider. This period is for proper documentation"
+      },
+      {
+        "id": 14,
+        "question": "Do I pay for Laboratory or Clinical investigations?",
+        "answer": "No"
+      },
+      {
+        "id": 15,
+        "question": "Can I be refunded for payment of medical bills incurred?",
+        "answer": "Reimbursement of medical expenses incurred can only be settled in conditions of emergency, accidents, or prevailing circumstances in which the ASHIA has prior notice and authorization was given for such care."
+      },
+      {
+        "id": 16,
+        "question": "Do I have to pay for drugs?",
+        "answer": "Yes, but 10% of the total amount"
+      },
+      {
+        "id": 17,
+        "question": "If I am refused treatment in my hospital, what do I do?",
+        "answer": "In case of refusal of treatment, enrollees are encouraged to call our help line:08021810222 immediately for prompt intervention. However this is not envisaged."
+      },
+      {
+        "id": 18,
+        "question": "Is there a limit to the number of times I can visit the hospital?",
+        "answer": "There is no limit to the number of times a member can visit the hospital for medical attention."
+      },
+      {
+        "id": 19,
+        "question": "Does the scheme cover maternity care?",
+        "answer": "The scheme covers female Principal beneficiaries or the wife of a male beneficiary for antenatal care and child delivery (including C/S) for up to 4 live births and also for gynaecological care."
+      },
+      {
+        "id": 20,
+        "question": "Does the scheme cover my newborn child or new spouse?",
+        "answer": "New born babies or new spouse are automatically included unto the scheme for civil servant family schemes, once the passports and other information are forwarded to ASHIA."
+      },
+      {
+        "id": 21,
+        "question": "How do I get access to specialist care?",
+        "answer": "Access to specialist care is through referrals from the enrolee’s primary provider. Specialist consultation can be accessed in same hospital or referred elsewhere."
+      },
+      {
+        "id": 22,
+        "question": "How do I access eye or dental care?",
+        "answer": "Referral letters from the primary providers or from ASHIA is necessary when accessing care from the dental and eye centres."
+      },
+      {
+        "id": 23,
+        "question": "If I am not satisfied with my healthcare provider, what do I do?",
+        "answer": "Complaints generating from misunderstanding of the scheme by either the provider or member, should be communicated to the ASHIA help line for prompt attention and resolution."
+      },
+      {
+        "id": 24,
+        "question": "Will I be refunded if I did not visit any healthcare provider in a year?",
+        "answer": "No, it remains in the pool so that it is used to subsidise for others."
+      },
+      {
+        "id": 25,
+        "question": "In case of an accident/emergency, what do I do?",
+        "answer": "Ans 1: If you are within your service area, go to your health provider or call the ASHIA help line for directives. Ans 2: If you are outside your primary station, you can go to any of the hospitals on our network of providers for treatment. In the unlikely event that you cannot locate one, kindly go to the nearest hospital but ensure that ASHIA is informed of this within 24 hours."
+      },
+      {
+        "id": 26,
+        "question": "Is substitution of enrolees or patients allowed?",
+        "answer": "Health insurance is based on each individual life so substitution of registered members with others is not an option."
+      },
+      {
+        "id": 27,
+        "question": "Do I need to come to the ASHIA office every time I need a referral?",
+        "answer": "Collection of referral letters to secondary care providers are not restricted to the ASHIA office, but should be collected from members primary care provider."
+      },
+      {
+        "id": 28,
+        "question": "Does my medical history or record get to my employers knowledge?",
+        "answer": "Knowledge of the medical history of our enrolees is strictly restricted to the attending hospital(s) and the ASHIA medical personnel. However, if there are exemptions, such can only be done with the express approval of the said enrolee."
+      },
+      {
+        "id": 29,
+        "question": "Is HIV/AIDS covered under the programme?",
+        "answer": "No. National Agency for the Control of AIDS (NACA) is handling the supply of anti-retroviral drugs."
+      },
+      {
+        "id": 30,
+        "question": "Of what advantage is the programme to me?",
+        "answer": "Beneficiaries have easy access to health care without payment at the point of treatment."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "Contact us via the details below, or enter your request.",
+    "officeAddressLines": [
+      "No. 6 Pete Ibida Street, Opposite Government House,",
+      "Awka, Anambra State, Nigeria."
+    ],
+    "emailsText": "info@ashiang.org or writeashia@yahoo.com,",
+    "phoneText": "(+234) 802 181 0222",
+    "registrationPointsTitle": "ASHIA Registration Points",
+    "registrationPoints": [
+      {
+        "facility": "Immaculate Heart Of Mary Nkpor",
+        "officer": "Ewulire Ifeoma",
+        "phone": "08160659536",
+        "lga": "Idemili North"
+      },
+      {
+        "facility": "St. Felix Hospital Nnewi",
+        "officer": "Chukwujekwu Ngozi",
+        "phone": "08063843431",
+        "lga": "Nnewi North"
+      },
+      {
+        "facility": "Our Lady Of Lourdes Hospital",
+        "officer": "Nsofor Ukamaka",
+        "phone": "08131369367",
+        "lga": "Ihiala"
+      },
+      {
+        "facility": "Idemili North Local Government HQ",
+        "officer": "Obiagba Sylvia",
+        "phone": "07066844969",
+        "lga": "Idemili North"
+      },
+      {
+        "facility": "Immaculate Heart Hospital Aguleri",
+        "officer": "Ndive Charity Adaobi",
+        "phone": "07067700424",
+        "lga": "Anambra East"
+      },
+      {
+        "facility": "General Hospital Onitsha",
+        "officer": "Kennedy Omini Eno And Chikwunie Uche Techular",
+        "phone": "08032572308, 09077660417",
+        "lga": "Onitsha North"
+      },
+      {
+        "facility": "St. Joseph Hospital Adazi-Nnukwu",
+        "officer": "Albert Jacinta",
+        "phone": "08061246828",
+        "lga": "Anaocha"
+      },
+      {
+        "facility": "St. Joseph Hospital And Maternity Ifite Ogwari",
+        "officer": "Obiorah Hapiness Maryclare Adaobi",
+        "phone": "09045342396",
+        "lga": "Ayemelum"
+      }
+    ],
+    "openingHours": [
+      {
+        "days": "Monday - Friday",
+        "hours": "08:00 - 16:00 (Office) / 8:30 AM - 6:30 PM (Enrollee Support)"
+      },
+      {
+        "days": "Saturday - Sunday",
+        "hours": "10:00 - 14:00 (Appointments / 24/7 Accredited Hospitals)"
+      }
+    ]
+  },
+  "privacyPolicy": {
+    "title": "Privacy Policy",
+    "sections": [
+      {
+        "heading": "Who we are",
+        "paragraphs": [
+          "Suggested text: Our website address is: http://www.ashiang.org."
+        ]
+      },
+      {
+        "heading": "Comments",
+        "paragraphs": [
+          "Suggested text: When visitors leave comments on the site we collect the data shown in the comments form, and also the visitor’s IP address and browser user agent string to help spam detection.",
+          "An anonymized string created from your email address (also called a hash) may be provided to the Gravatar service to see if you are using it. The Gravatar service privacy policy is available here: https://automattic.com/privacy/. After approval of your comment, your profile picture is visible to the public in the context of your comment."
+        ]
+      },
+      {
+        "heading": "Media",
+        "paragraphs": [
+          "Suggested text: If you upload images to the website, you should avoid uploading images with embedded location data (EXIF GPS) included. Visitors to the website can download and extract any location data from images on the website."
+        ]
+      },
+      {
+        "heading": "Cookies",
+        "paragraphs": [
+          "Suggested text: If you leave a comment on our site you may opt-in to saving your name, email address and website in cookies. These are for your convenience so that you do not have to fill in your details again when you leave another comment. These cookies will last for one year.",
+          "If you visit our login page, we will set a temporary cookie to determine if your browser accepts cookies. This cookie contains no personal data and is discarded when you close your browser.",
+          "When you log in, we will also set up several cookies to save your login information and your screen display choices. Login cookies last for two days, and screen options cookies last for a year. If you select \"Remember Me\", your login will persist for two weeks. If you log out of your account, the login cookies will be removed.",
+          "If you edit or publish an article, an additional cookie will be saved in your browser. This cookie includes no personal data and simply indicates the post ID of the article you just edited. It expires after 1 day."
+        ]
+      },
+      {
+        "heading": "Embedded content from other websites",
+        "paragraphs": [
+          "Suggested text: Articles on this site may include embedded content (e.g. videos, images, articles, etc.). Embedded content from other websites behaves in the exact same way as if the visitor has visited the other website.",
+          "These websites may collect data about you, use cookies, embed additional third-party tracking, and monitor your interaction with that embedded content, including tracking your interaction with the embedded content if you have an account and are logged in to that website."
+        ]
+      },
+      {
+        "heading": "Who we share your data with",
+        "paragraphs": [
+          "Suggested text: If you request a password reset, your IP address will be included in the reset email."
+        ]
+      },
+      {
+        "heading": "How long we retain your data",
+        "paragraphs": [
+          "Suggested text: If you leave a comment, the comment and its metadata are retained indefinitely. This is so we can recognize and approve any follow-up comments automatically instead of holding them in a moderation queue.",
+          "For users that register on our website (if any), we also store the personal information they provide in their user profile. All users can see, edit, or delete their personal information at any time (except they cannot change their username). Website administrators can also see and edit that information."
+        ]
+      },
+      {
+        "heading": "What rights you have over your data",
+        "paragraphs": [
+          "Suggested text: If you have an account on this site, or have left comments, you can request to receive an exported file of the personal data we hold about you, including any data you have provided to us. You can also request that we erase any personal data we hold about you. This does not include any data we are obliged to keep for administrative, legal, or security purposes."
+        ]
+      },
+      {
+        "heading": "Where we send your data",
+        "paragraphs": [
+          "Suggested text: Visitor comments may be checked through an automated spam detection service."
+        ]
+      }
+    ]
+  }
+}

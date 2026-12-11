@@ -1,0 +1,165 @@
+{
+  "agencyName": "Anambra State Health Insurance Agency",
+  "shortName": "ASHIA",
+  "tagline": "Official Website",
+  "logo": "/assets/images/ashia-web-logo.png",
+  "favicon": "/assets/images/ashia-logo-180.jpg",
+  "topBar": {
+    "hoursLabel": "OPENED ON WEEKDAYS FROM",
+    "hoursValue": "8:30 AM TO 6:30 PM",
+    "links": [
+      {
+        "label": "History",
+        "path": "/aboutus"
+      },
+      {
+        "label": "News",
+        "path": "/blog"
+      },
+      {
+        "label": "Privacy Policy",
+        "path": "/privacy-policy"
+      }
+    ]
+  },
+  "headerPhones": "+2348144445376, 08059304487, 09133269281",
+  "primaryPhoneHref": "tel:08144445376",
+  "navigation": [
+    {
+      "label": "Home",
+      "path": "/"
+    },
+    {
+      "label": "About",
+      "path": "/aboutus"
+    },
+    {
+      "label": "Services",
+      "path": "/services"
+    },
+    {
+      "label": "Benefits",
+      "path": "/benefits"
+    },
+    {
+      "label": "Providers",
+      "href": "https://web.archive.org/web/20261207170031/https://www.ashiang.org/wp-content/uploads/2022/07/ASHIA-HCPs-1.pdf",
+      "originalHref": "https://www.ashiang.org/wp-content/uploads/2022/07/ASHIA-HCPs-1.pdf",
+      "external": true
+    },
+    {
+      "label": "FAQ",
+      "path": "/faq"
+    },
+    {
+      "label": "Gallery",
+      "path": "/#gallery"
+    },
+    {
+      "label": "News/Blog",
+      "path": "/blog"
+    },
+    {
+      "label": "Documents",
+      "path": "/blog",
+      "children": [
+        {
+          "label": "ASHIA HCPs",
+          "href": "https://web.archive.org/web/20261207170031/https://www.ashiang.org/wp-content/uploads/2022/07/ASHIA-HCPs-1.pdf",
+          "external": true
+        },
+        {
+          "label": "Operational Guideline",
+          "href": "https://web.archive.org/web/20261207170031/https://www.ashiang.org/wp-content/uploads/2022/07/ASHIS-OPERATIONAL-GUIDELINE-March-2022-1.pdf",
+          "external": true
+        },
+        {
+          "label": "Benefit Package",
+          "href": "https://web.archive.org/web/20261207170031/http://www.ashiang.org/wp-content/uploads/2025/04/BENEFITS-PACKAGE-FOR-ANAMBRA-STATE-HEALTH-SCHEME.pdf",
+          "external": true
+        },
+        {
+          "label": "Assessing determinants of enrollees satisfaction.11",
+          "href": "https://web.archive.org/web/20261207170031/http://www.ashiang.org/wp-content/uploads/2025/05/assessing_determinants_of_enrollees__satisfaction.11-1.pdf",
+          "external": true
+        }
+      ]
+    },
+    {
+      "label": "Contact",
+      "path": "/contact"
+    },
+    {
+      "label": "Policy Brief",
+      "path": "/blog",
+      "children": [
+        {
+          "label": "Policy Brief HSB 1",
+          "href": "https://web.archive.org/web/20261207170031/http://www.ashiang.org/wp-content/uploads/2025/04/Policy-Brief-HSB-1.pdf",
+          "external": true
+        },
+        {
+          "label": "Policy Brief ADM",
+          "href": "https://web.archive.org/web/20261207170031/http://www.ashiang.org/wp-content/uploads/2025/04/Policy-Brief-ADM.pdf",
+          "external": true
+        },
+        {
+          "label": "Policy Brief 3B",
+          "href": "https://web.archive.org/web/20261207170031/http://www.ashiang.org/wp-content/uploads/2025/04/Policy-Brief-3B.pdf",
+          "external": true
+        }
+      ]
+    },
+    {
+      "label": "Facility Onboarding",
+      "href": "https://ee.kobotoolbox.org/x/6Eq9NtkA",
+      "external": true
+    }
+  ],
+  "contactInfo": {
+    "location": "No. 6 Pete Ibida Street, Opposite Government House, Awka, Anambra State, Nigeria.",
+    "hours": "MON-FRI: 08:00-16:00",
+    "phone": "08021810222",
+    "phoneFormatted": "(+234) 802 181 0222",
+    "emails": [
+      "info@ashiang.org",
+      "writeashia@yahoo.com"
+    ],
+    "socials": [
+      {
+        "label": "FACEBOOK",
+        "href": "https://facebook.com"
+      },
+      {
+        "label": "INSTAGRAM",
+        "href": "https://instagram.com"
+      },
+      {
+        "label": "TWITTER",
+        "href": "https://twitter.com"
+      }
+    ]
+  },
+  "footerPages": [
+    {
+      "label": "Home",
+      "path": "/"
+    },
+    {
+      "label": "Services",
+      "path": "/services"
+    },
+    {
+      "label": "Appointment",
+      "path": "/timetable"
+    },
+    {
+      "label": "About",
+      "path": "/aboutus"
+    },
+    {
+      "label": "Contact",
+      "path": "/contact"
+    }
+  ]
+}
