@@ -934,4 +934,70 @@
   .plan-services-cols {
     grid-template-columns: 1fr;
   }
+  .section {
+    padding: 44px 0;
+  }
+  .container {
+    padding: 0 16px;
+  }
+  .topbar-inner {
+    justify-content: center;
+    text-align: center;
+    gap: 6px;
+    padding: 8px 0;
+  }
+  .brand-logo img {
+    height: 42px;
+    max-width: 220px;
+  }
+  .hero {
+    min-height: 420px;
+  }
+  .hero-content {
+    padding: 48px 0 72px;
+  }
+  .hero-title {
+    font-size: clamp(24px, 7vw, 34px);
+    word-break: break-word;
+  }
+  .split-card {
+    flex-direction: column;
+    padding: 22px;
+  }
+  .btn {
+    max-width: 100%;
+    white-space: normal;
+    text-align: center;
+    padding: 12px 18px;
+  }
+  .tabs-header {
+    gap: 4px;
+  }
+  .tab-btn {
+    padding: 10px 12px;
+    font-size: 13px;
+  }
+  .faq-question {
+    padding: 14px 16px;
+    font-size: 14.5px;
+  }
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+@media (max-width: 420px) {
+  .topbar-hours {
+    font-size: 11px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .brand-logo img {
+    height: 36px;
+    max-width: 190px;
+  }
+  .page-banner {
+    padding: 34px 0;
+  }
 }

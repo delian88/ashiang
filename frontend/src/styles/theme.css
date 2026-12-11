@@ -39,16 +39,29 @@
 
 html {
   scroll-behavior: smooth;
+  width: 100%;
+  overflow-x: clip;
+  -webkit-text-size-adjust: 100%;
 }
 
 body {
   margin: 0;
+  width: 100%;
+  min-width: 0;
+  overflow-x: clip;
   font-family: var(--font-body);
   font-size: 15px;
   line-height: 1.7;
   color: var(--ashia-text);
   background: var(--ashia-white);
   -webkit-font-smoothing: antialiased;
+}
+
+.app-shell,
+main,
+section {
+  max-width: 100%;
+  overflow-x: clip;
 }
 
 h1,
