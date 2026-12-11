@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+frontend/dist/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Runtime submissions
+backend/data/submissions/*.json
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.env
+.env.local
